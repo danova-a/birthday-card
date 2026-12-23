@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С днём рождения, Даша! 💜</title>
+    <link rel="icon" type="image/png" href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f382.png">
+    <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f382.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@400;600&family=Pacifico&family=Rajdhani:wght@400;700&family=Berkshire+Swash&family=League+Script&family=Lilita+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <!-- BACKGROUND WITH MESH GRADIENT -->
+    <div class="background"></div>
+    <div class="night-sky" id="nightSky"></div>
+
+    <!-- FLOATING HEARTS CANVAS -->
+    <canvas id="heartsCanvas"></canvas>
+
+    <!-- CINEMATIC ELEMENTS -->
+    <div class="cinematic-vignette"></div>
+    <div class="moon-glow"></div>
+    <canvas id="starGatherCanvas"></canvas>
+    <div id="cinematicQuote">С днём рождения,<br>Даша! 🎂</div>
+
+    <!-- MAC SPINNER ICON -->
+    <button id="musicToggle" class="music-toggle muted" aria-label="Toggle Music">
+        <i class="fa fa-volume-off"></i>
+    </button>
+    <div id="wheelIcon" title="Play Game!">
+        <div class="c-loader">
+            <div class="c-color"></div>
+            <div class="c-color"></div>
+            <div class="c-color"></div>
+            <div class="c-color"></div>
+            <div class="c-color"></div>
+            <div class="c-color"></div>
+        </div>
+    </div>
+
+    <!-- BUNTING FLAGS -->
+    <div class="bunting-container">
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+        <div class="flag"></div>
+    </div>
+
+    <!-- CAKE CONTAINER -->
+    <div class="cake-container">
+        <div class="balloon-text">
+            <div class="happy">
+                <div class="balloon balloon1 balloon-anim1"></div>
+                <div class="balloon balloon2 balloon-anim6"></div>
+                <div class="balloon balloon3 balloon-anim3"></div>
+                <div class="balloon balloon4 balloon-anim4"></div>
+                <div class="balloon balloon5 balloon-anim5"></div>
+            </div>
+            <div class="birthday">
+                <div class="balloon balloon3 balloon-anim6"></div>
+                <div class="balloon balloon1 balloon-anim2"></div>
+                <div class="balloon balloon4 balloon-anim1"></div>
+                <div class="balloon balloon2 balloon-anim6"></div>
+                <div class="balloon balloon1 balloon-anim4"></div>
+                <div class="balloon balloon3 balloon-anim5"></div>
+                <div class="balloon balloon2 balloon-anim1"></div>
+                <div class="balloon balloon4 balloon-anim6"></div>
+            </div>
+            <div class="name">Emily</div>
+        </div>
+        <div class="cake">
+            <div class="plate"></div>
+            <div class="layer layer-bottom"></div>
+            <div class="layer layer-middle"></div>
+            <div class="layer layer-top"></div>
+            <div class="icing"></div>
+            <div class="drip drip1"></div>
+            <div class="drip drip2"></div>
+            <div class="drip drip3"></div>
+            <div class="candles-cluster">
+                <div class="candle c1">
+                    <div class="wick"></div>
+                    <div class="flame"></div><span class="candle-smoke s1"></span><span
+                        class="candle-smoke s2"></span><span class="candle-smoke s3"></span>
+                </div>
+                <div class="candle c2">
+                    <div class="wick"></div>
+                    <div class="flame"></div><span class="candle-smoke s1"></span><span
+                        class="candle-smoke s2"></span><span class="candle-smoke s3"></span>
+                </div>
+                <div class="candle c3">
+                    <div class="wick"></div>
+                    <div class="flame"></div><span class="candle-smoke s1"></span><span
+                        class="candle-smoke s2"></span><span class="candle-smoke s3"></span>
+                </div>
+                <div class="candle c4">
+                    <div class="wick"></div>
+                    <div class="flame"></div><span class="candle-smoke s1"></span><span
+                        class="candle-smoke s2"></span><span class="candle-smoke s3"></span>
+                </div>
+                <div class="candle c5">
+                    <div class="wick"></div>
+                    <div class="flame"></div><span class="candle-smoke s1"></span><span
+                        class="candle-smoke s2"></span><span class="candle-smoke s3"></span>
+                </div>
+                <div class="candle c6">
+                    <div class="wick"></div>
+                    <div class="flame"></div><span class="candle-smoke s1"></span><span
+                        class="candle-smoke s2"></span><span class="candle-smoke s3"></span>
+                </div>
+                <div class="candle c7">
+                    <div class="wick"></div>
+                    <div class="flame"></div><span class="candle-smoke s1"></span><span
+                        class="candle-smoke s2"></span><span class="candle-smoke s3"></span>
+                </div>
+            </div>
+        </div>
+
+        <h1 class="wish-text" id="wishText">Пусть все твои желания сбудутся...</h1>
+    </div>
+
+    <!-- LOVE LETTER CARD -->
+    <div class="letter-card" id="messageCard" style="display: none;">
+        <button class="close-card-btn" id="closeCardBtn" aria-label="Close message">×</button>
+        <div class="photo-container">
+            <img id="messagePhoto" alt="Фото" loading="lazy" decoding="async">
+            <span class="photo-placeholder-text" id="photoFallback" style="display: none;">Фото не добавлено</span>
+        </div>
+        <div class="time-counter" id="timeCounter"></div>
+        <p>С днем рождения дорогая! Это песня написана специально для тебя</p>
+        <div class="heart-photos-container"></div>
+    </div>
+
+    <!-- ENVELOPE BUTTON -->
+    <div class="envelope-wrapper" id="messageBtn">
+        <div class="envelope-container">
+            <div class="envelope-mini-hearts">
+                <div class="mini-heart"></div>
+                <div class="mini-heart"></div>
+                <div class="mini-heart"></div>
+                <div class="mini-heart"></div>
+                <div class="mini-heart"></div>
+            </div>
+            <div class="wing left"></div>
+            <div class="wing right"></div>
+            <div class="envelope-top"></div>
+            <div class="envelope-body"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-card">
+                <div class="envelope-text">Тебе<br>письмо<br>💌</div>
+                <div class="envelope-heart"></div>
+            </div>
+            <div class="envelope-shadow"></div>
+        </div>
+    </div>
+
+    <!-- Made With Love Widget -->
+    <div class="made-with-love-btn" id="mwlBtn">❤️</div>
+
+    <div class="mwl-overlay" id="mwlOverlay">
+        <div class="mwl-close" id="mwlClose">&times;</div>
+        <div class="mwl-container">
+            <div class="mwl-hometown">
+                <div class="mwl-heart"></div>
+                <div class="mwl-top" id="mwlTop">Сделала</div>
+                <div class="mwl-city">Алёна Д.</div>
+                <div class="mwl-bottom" id="mwlBottom">с любовью</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External Libraries & Scripts -->
+    <script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
+    <script src="config.js"></script>
+    <script src="script.js" defer></script>
+
+    <!-- WHEEL GAME MODAL -->
+    <div id="gameModal" class="game-modal">
+        <button class="close-modal-btn" id="closeGameModal">&times;</button>
+        <div class="game-outer-container">
+            <h1 class="game-wish">- Wishing you -</h1>
+            <div class="game-container">
+                <div class="game-arrow"></div>
+                <div class="game-wheel">
+                    <div class="game-inner-wheel" id="wheel">
+                        <div class="game-section">
+                            <span class="game-b-day">Happy Birthday!</span>
+                        </div>
+                        <div class="game-section">
+                            <span class="game-vertical game-joy">O</span>
+                        </div>
+                        <div class="game-section" id="game-love">
+                            <span class="fa fa-heart game-pulse"></span>
+                        </div>
+                        <div class="game-section">
+                            <span class="game-adventure">New Adventures</span>
+                        </div>
+                        <div class="game-section">
+                            <span class="game-vertical game-fun">U</span>
+                        </div>
+                        <div class="game-section">
+                            <span class="game-lots">lots of</span>
+                            <span class="fa fa-birthday-cake"></span>
+                        </div>
+                    </div>
+                    <div class="game-spin-button" id="spinButton"></div>
+                </div>
+            </div>
+        </div>
+    </div> <!-- End of gameModal -->
+
+    <!-- WISH OVERLAY -->
+    <div class="wish-overlay" id="wishOverlay">
+        <div class="wish-text-content">
+            Ух ты, какая быстрая! 🌠<br><br>
+            А теперь закрой глаза и загадай желание...<br><br>
+            Пусть этот год исполнит всё задуманное!
+        </div>
+        <button class="wish-close-btn" id="closeWishOverlay">Спасибо! ✨</button>
+    </div>
+
+    <!-- BERRY OVERLAY -->
+    <div class="berry-overlay" id="berryOverlay">
+        <button class="close-modal-btn" id="closeBerryOverlay"
+            style="color:white; z-index:99999999999;">&times;</button>
+        <h1 class="berry-title">
+            I love<br>you berrrry<br>much
+        </h1>
+        <div class="cherry-container-1">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+        <div class="cherry-container-2">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+        <div class="cherry-container-3">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+        <div class="cherry-container-4">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+        <div class="cherry-container-5">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+        <div class="cherry-container-6">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+        <div class="cherry-container-7">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+        <div class="cherry-container-8">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+        <div class="cherry-container-9">
+            <div class="cherry">
+                <div class="leaf"></div>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+
+</html>
