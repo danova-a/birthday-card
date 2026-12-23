@@ -1277,7 +1277,6 @@
             });
         });
 
-        const wheelIcon = document.getElementById('wheelIcon');
         const gameModal = document.getElementById('gameModal');
         const closeGameModal = document.getElementById('closeGameModal');
         const wheel = document.getElementById('wheel');
@@ -1460,11 +1459,7 @@
         }
         // --- END CINEMATIC ENDING LOGIC ---
 
-        wheelIcon.addEventListener('click', () => {
-            playLoudEffect(sparkleSound, 7);
-            gameModal.classList.add('active');
-            if (window.createjs) createjs.Ticker.paused = true;
-        });
+        // Игра-колесо удалена из разметки, поэтому модалка игры недоступна
 
         function closeWheelGame() {
             gameModal.classList.add('closing');

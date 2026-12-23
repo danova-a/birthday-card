@@ -41,6 +41,9 @@
 - `script.js` — логика: музыка (`const bgMusic = new Audio(CONFIG.musicFiles.bgMusic)`),
   шарики, свечи, письмо, звёзды.
 
+Игра-колесо (цветной спиннер в правом верхнем углу) удалена из разметки, стилей и скрипта —
+модалка игры больше не открывается и на экране ничего лишнего не отображается.
+
 ## Благодарность
 
 Шаблон: [ravanaliyev/birthday-surprise-website](https://github.com/ravanaliyev/birthday-surprise-website)

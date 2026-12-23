@@ -184,18 +184,6 @@
 
 
 
-        /* ========== MAC SPINNER ICON (USER ORIGINAL) ========== */
-        #wheelIcon {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            z-index: 1000;
-            cursor: pointer;
-            transform: scale(0.11);
-            transform-origin: top right;
-            will-change: transform;
-        }
-
         /* ========== MUSIC TOGGLE BUTTON ========== */
         .music-toggle {
             position: fixed;
@@ -240,45 +228,6 @@
                 left: 15px;
                 font-size: 18px;
             }
-        }
-
-        .c-loader {
-            width: 200px;
-            height: 200px;
-            border-radius: 50%;
-            background: blue;
-            position: relative;
-            overflow: hidden;
-            animation: rotate 1s linear infinite;
-        }
-
-        @keyframes rotate {
-            100% {
-                transform: rotate(360deg);
-            }
-        }
-
-        .c-color {
-            width: 150px;
-            height: 150px;
-            position: absolute;
-            border-radius: inherit;
-            margin: auto;
-        }
-
-        .c-color:nth-child(1) {
-            top: -50px;
-            left: 0;
-            right: 0;
-            background: #4cca26;
-            box-shadow: 45px 15px #ff554a,
-                73px 80px #bd5ed4,
-                25px 145px #1699f5,
-                -45px 131px #4cc926,
-                -70px 50px #ffd001,
-                -25px 5px #ff554a inset,
-                -75px 60px #fda500 inset,
-                -50px 131px #ffd001 inset;
         }
 
         /* ========== BUNTING FLAGS ========== */
@@ -1933,10 +1882,6 @@
                 transform-origin: bottom center;
             }
 
-            #wheelIcon {
-                transform: scale(0.08);
-            }
-
             .bunting-container {
                 gap: 5px;
                 top: 10px;
@@ -3067,13 +3012,6 @@
         .cinematic-mode .envelope-wrapper .wing {
             animation-duration: 0.4s !important;
             /* Kanat çırpışını hafiflet (0.15s'den 0.4s'ye) */
-        }
-
-        .cinematic-mode #wheelIcon {
-            opacity: 0 !important;
-            transform: scale(0) !important;
-            pointer-events: none !important;
-            transition: all 2s cubic-bezier(0.4, 0, 0.2, 1) !important;
         }
 
         /* Final Quote Style */
