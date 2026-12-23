@@ -442,7 +442,7 @@
                         'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
                     const bd = new Date(CONFIG.birthdayDate + 'T00:00:00');
                     counterEl.style.display = 'block';
-                    counterEl.innerHTML = `🎂 <b>${bd.getDate()}</b> ${months[bd.getMonth()]} ${bd.getFullYear()}`;
+                    counterEl.innerHTML = `🎂 <b>${bd.getDate()}</b> ${months[bd.getMonth()]} ${bd.getFullYear()} г.`;
                 }
                 return;
             }
